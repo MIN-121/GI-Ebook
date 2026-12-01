@@ -3,7 +3,8 @@ param(
         ".\books",
         ".\characters",
         ".\weapons",
-        ".\artifacts"
+        ".\artifacts",
+        ".\creatures"
     ),
     [string]$OutputDir = ".\output"
 )
